@@ -6,7 +6,7 @@
 `ssh -L 8888:localhost:8888 plexadmin@ml-box.canadaeast.cloudapp.azure.com`
 
 
-### SSH File sync  
+### SSH File Sync  
 * Ashish computer:   
 `sudo sshfs -o allow_other,default_permissions plexadmin@ml-box.canadaeast.cloudapp.azure.com:/kaggle/dev/ashish /mnt/kaggle/dev/ashish`   
 
