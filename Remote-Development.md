@@ -5,12 +5,16 @@
 `ssh plexadmin@ml-box-gpu.eastus.cloudapp.azure.com`  
 
 ### SSH File sync  
-`sudo sshfs -o allow_other,default_permissions plexadmin@ml-box.canadaeast.cloudapp.azure.com:/kaggle/dev/ashish /mnt/kaggle/dev/ashish`  
+* Ashish computer: 
+`sudo sshfs -o allow_other,default_permissions plexadmin@ml-box.canadaeast.cloudapp.azure.com:/kaggle/dev/ashish /mnt/kaggle/dev/ashish`
 
-### Mount VHD to VM
-https://convective.wordpress.com/2014/05/27/disk-storage-on-linux-vms-in-azure/
-# fdisk -l
-# mkfs -t ext4 -m 1 /dev/sdc1
-# mkdir /mnt/data
-# mount –t ext4 /dev/sdc1 /mnt/data
-# lsblk ‒‒fs
+* Jovan computer: 
+'sudo sshfs -o allow_other,default_permissions,IdentityFile=~/.ssh/id_rsa plexadmin@ml-box-gpu.eastus.cloudapp.azure.com:/kaggle/dev/jovan/ ~/sshfs/'  
+
+### Mount VHD to VM  
+https://convective.wordpress.com/2014/05/27/disk-storage-on-linux-vms-in-azure/  
+`fdisk -l`  
+`mkfs -t ext4 -m 1 /dev/sdc1` 
+`mkdir /mnt/data` 
+`mount –t ext4 /dev/sdc1 /mnt/data` 
+`lsblk ‒‒fs` 
