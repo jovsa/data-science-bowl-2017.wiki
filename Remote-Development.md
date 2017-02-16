@@ -5,10 +5,10 @@
 `ssh plexadmin@ml-box-gpu.eastus.cloudapp.azure.com`  
 
 ### SSH File sync  
-* Ashish computer: 
-`sudo sshfs -o allow_other,default_permissions plexadmin@ml-box.canadaeast.cloudapp.azure.com:/kaggle/dev/ashish /mnt/kaggle/dev/ashish`
+* Ashish computer:   
+`sudo sshfs -o allow_other,default_permissions plexadmin@ml-box.canadaeast.cloudapp.azure.com:/kaggle/dev/ashish /mnt/kaggle/dev/ashish`  
 
-* Jovan computer: 
+* Jovan computer:   
 'sudo sshfs -o allow_other,default_permissions,IdentityFile=~/.ssh/id_rsa plexadmin@ml-box-gpu.eastus.cloudapp.azure.com:/kaggle/dev/jovan/ ~/sshfs/'  
 
 ### Mount VHD to VM    
