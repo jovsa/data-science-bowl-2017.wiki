@@ -1,5 +1,5 @@
 ### SSH Tunnel  
-* _ml-box_  
+* ml-box  
 `ssh -L 8888:localhost:8888 plexadmin@ml-box.canadaeast.cloudapp.azure.com`
 * ml-box-gpu  
 `ssh plexadmin@ml-box-gpu.eastus.cloudapp.azure.com`  
@@ -8,7 +8,7 @@
 * Ashish computer:   
 `sudo sshfs -o allow_other,default_permissions plexadmin@ml-box.canadaeast.cloudapp.azure.com:/kaggle/dev/ashish /mnt/kaggle/dev/ashish`  
 
-* Jovan computer:   
+* Jovan computer:     
 'sudo sshfs -o allow_other,default_permissions,IdentityFile=~/.ssh/id_rsa plexadmin@ml-box-gpu.eastus.cloudapp.azure.com:/kaggle/dev/jovan/ ~/sshfs/'  
 
 ### Mount VHD to VM    
