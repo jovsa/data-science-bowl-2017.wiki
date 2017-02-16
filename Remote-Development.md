@@ -1,8 +1,10 @@
-### SSH Tunnel  
-* ml-box  
-`ssh -L 8888:localhost:8888 plexadmin@ml-box.canadaeast.cloudapp.azure.com`
+### SSH Tunnel 
 * ml-box-gpu  
 `ssh plexadmin@ml-box-gpu.eastus.cloudapp.azure.com`  
+ 
+* ml-box (depreciated)
+`ssh -L 8888:localhost:8888 plexadmin@ml-box.canadaeast.cloudapp.azure.com`
+
 
 ### SSH File sync  
 * Ashish computer:   
