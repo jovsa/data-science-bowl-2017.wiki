@@ -1,11 +1,11 @@
 ### SSH Tunnel  
 * ml-box  
 `ssh -L 8888:localhost:8888 plexadmin@ml-box.canadaeast.cloudapp.azure.com`
-* ml-box-gpu
-# ssh plexadmin@ml-box-gpu.eastus.cloudapp.azure.com
+* ml-box-gpu  
+`ssh plexadmin@ml-box-gpu.eastus.cloudapp.azure.com`  
 
-### SSH File sync
-# sudo sshfs -o allow_other,default_permissions plexadmin@ml-box.canadaeast.cloudapp.azure.com:/kaggle/dev/ashish /mnt/kaggle/dev/ashish
+### SSH File sync  
+`sudo sshfs -o allow_other,default_permissions plexadmin@ml-box.canadaeast.cloudapp.azure.com:/kaggle/dev/ashish /mnt/kaggle/dev/ashish`  
 
 ### Mount VHD to VM
 https://convective.wordpress.com/2014/05/27/disk-storage-on-linux-vms-in-azure/
