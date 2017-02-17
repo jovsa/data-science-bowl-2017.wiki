@@ -16,7 +16,7 @@
 ### Mount VHD to VM    
 https://convective.wordpress.com/2014/05/27/disk-storage-on-linux-vms-in-azure/    
 `fdisk -l`   
-`mkfs -t ext4 -m 1 /dev/sdc1`  
-`mkdir /mnt/data`   
+`mkfs -t ext4 -m 1 /dev/sdc1`  <-- don't run if VHD already exists
+`mkdir /mnt/data`   <-- don't run if VHD already exists
 `mount –t ext4 /dev/sdc1 /mnt/data`   
 `lsblk ‒‒fs`   
