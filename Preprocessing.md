@@ -1,2 +1,2 @@
-segmented_lungs_%s.npy - segmentation mask for input
-segmented_lungs_fill_%s.npy - segmentation mask for input with infill of lung structures
+scan_segmented_lungs_%s.npy - input with segmentation mask applied
+scan_segmented_lungs_fill_%s.npy - input with lung fill segmentation mask applied
