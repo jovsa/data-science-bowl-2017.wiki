@@ -1,7 +1,7 @@
 ### SSH Tunnel 
 * ml-box-gpu  
 `ssh plexadmin@ml-box-gpu.eastus.cloudapp.azure.com`  
-_alternatively, to connect to a port_  
+_alternatively, to connect to a port_
 `ssh -L 8888:localhost:8888 plexadmin@ml-box-gpu.eastus.cloudapp.azure.com`  
  
 * ml-box (depreciated as of Feb 1, 2017)   
