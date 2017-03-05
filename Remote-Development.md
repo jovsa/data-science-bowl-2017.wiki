@@ -9,7 +9,7 @@ _alternatively, to connect to a port_
 `ssh -L 8888:localhost:8888 plexadmin@ml-box.canadaeast.cloudapp.azure.com`
 
 
-### SSH File Sync (mount)  
+### SSH File Sync   
 * Ashish computer:   
  * Mounting:  
 `sudo sshfs -o allow_other,default_permissions plexadmin@ml-box.canadaeast.cloudapp.azure.com:/kaggle/dev/ashish /mnt/kaggle/dev/ashish`  
@@ -20,9 +20,12 @@ _alternatively, to connect to a port_
 * Jovan computer: 
   * Mounting:  
 `sudo sshfs -o allow_other,default_permissions,IdentityFile=~/.ssh/id_rsa plexadmin@ml-box-gpu.eastus.cloudapp.azure.com:/kaggle/dev/jovan/ ~/sshfs/`  
- * Unmounting:
+ * Unmounting:  
 `sudo diskutil unmount ~/sshfs/`   
 
+
+* Other commands:  
+`chmod a+rwx ~/sshfs/`
  
 
 ### Mount VHD to VM    
