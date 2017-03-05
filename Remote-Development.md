@@ -24,7 +24,8 @@ _alternatively, to connect to a port_
 `sudo diskutil unmount ~/sshfs/`   
 
 
-* Other commands:  
+* Other commands:
+ * Grand access to mounted folder:    
 `chmod a+rwx ~/sshfs/`
  
 
