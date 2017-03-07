@@ -28,7 +28,8 @@ _alternatively, to connect to a port_
 `chmod a+rwx ~/sshfs/`
  
 * Resources to set up SSH file sync:  
- * https://amaral.northwestern.edu/resources/guides/mounting-remote-folder-os-x-over-ssh  
+ * [Mac-OS](https://amaral.northwestern.edu/resources/guides/mounting-remote-folder-os-x-over-ssh)   
+
 ## Mount VHD to VM    
 https://convective.wordpress.com/2014/05/27/disk-storage-on-linux-vms-in-azure/    
 `fdisk -l`   
