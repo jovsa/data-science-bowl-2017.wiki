@@ -37,5 +37,7 @@ https://convective.wordpress.com/2014/05/27/disk-storage-on-linux-vms-in-azure/
 
 `mkdir /mnt/data`   <-- DONT run if VHD already exists
 
-`mount –t ext4 /dev/sdc1 /mnt/data`   
+`sudo mount -t ext4 /dev/sdc1 /kaggle`
+`sudo mount -t ext4 /dev/sdd /kaggle_2`
+`sudo mount -t ext4 /dev/sdb1 /kaggle_3`   
 `lsblk ‒‒fs`   
