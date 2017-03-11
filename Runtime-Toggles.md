@@ -11,4 +11,5 @@ Start tensorboard on any port (port 8008 for example):
 
 
 ## GPU 
+To get tensorflow to not use any GPU:  
 `CUDA_VISIBLE_DEVICES="" python model.py`  
