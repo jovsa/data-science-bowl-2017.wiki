@@ -4,6 +4,7 @@
 > Total Time usage: 1:19:21
 
 > Model id: 58b7c411-14d8-46ac-9f2d-3f1124bcc28b (1490139095)
+> Possible mistake in _Y labels due to incorrect copying. Ignore this run
 
 > Model id: bb8b9e23-c6c8-4f5e-b176-fdda2c25d4bc (1490158120)
 > First model run with weighted_log_loss and segmented input chunks
