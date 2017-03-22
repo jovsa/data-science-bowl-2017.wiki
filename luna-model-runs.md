@@ -1,4 +1,18 @@
-> Model id: e03f0475-091e-4821-862e-ae5303d670c8
+> Model id: e03f0475-091e-4821-862e-ae5303d670c8 (1489718083)
 > Pre-train validation log loss: 0.98835
 > Post-train validation log loss: 0.25396
 > Total Time usage: 1:19:21
+
+> Model id: 58b7c411-14d8-46ac-9f2d-3f1124bcc28b (1490139095)
+
+> Model id: bb8b9e23-c6c8-4f5e-b176-fdda2c25d4bc (1490158120)
+> First model run with weighted_log_loss and segmented input chunks
+
+> Model id: 47fcb401-f802-4291-af34-e3af905ca791 (1490212225)
+> First model run with new metrics (precision, recall, sensitivity)
+
+> Model id: 4ac606cc-c995-48d7-a166-da582d67186a (1490217350)
+> Model run with new metrics removed (weighted_log_loss)
+
+> Model id: caa963cd-e697-4458-8a6f-66faedb32b01 (1490222219)
+> Model run with code reverted to commit 108a7ee5c4de52312aac8309b2b23b8bba803bf4 (Minimize based on weighted log loss. Train LUNA model on chunks from segmented scans.)
