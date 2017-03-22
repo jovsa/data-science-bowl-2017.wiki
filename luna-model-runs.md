@@ -10,6 +10,7 @@
 
 > Model id: 47fcb401-f802-4291-af34-e3af905ca791 (1490212225)
 > First model run with new metrics (precision, recall, sensitivity)
+> Anomalous increased in log_loss, weighted_log_loss at around 25k steps
 
 > Model id: 4ac606cc-c995-48d7-a166-da582d67186a (1490217350)
 > Model run with new metrics removed (weighted_log_loss)
