@@ -18,3 +18,7 @@
 
 > Model id: caa963cd-e697-4458-8a6f-66faedb32b01 (1490222219)
 > Model run with code reverted to commit 108a7ee5c4de52312aac8309b2b23b8bba803bf4 (Minimize based on weighted log loss. Train LUNA model on chunks from segmented scans.)
+
+> Model id: df592dcc-04ef-4ec5-87c2-5ca4229cd1f4 (1490233056)
+> Model run with commit df359a3af10a6e83ac46ce8aa4823a93bc3bba87 reverted. Also seeded np.random with 42 to generated identical batches.
+
