@@ -26,4 +26,10 @@
 > Pre-train validation precision: 0.15912
 > Pre-train validation recall: 0.15912
 
+>Post-train validation log loss scikit: 4.4756
+>Post-train validation accuracy: 0.87042
+>Post-train validation precision: 0.87042
+>Post-train validation recall: 0.87042
+>Model id: df592dcc-04ef-4ec5-87c2-5ca4229cd1f4
+
 
