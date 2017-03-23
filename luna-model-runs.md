@@ -31,7 +31,7 @@
 >Post-train validation precision: 0.87042
 >Post-train validation recall: 0.87042
 
-#### Model id: 189c0de1-2a23-4758-8ffb-f2b9388b59da
+#### Model id: 189c0de1-2a23-4758-8ffb-f2b9388b59da(1490239148)
 > This model, the optimization metric is regualar log loss. 
 >Pre-train validation log loss scikit: 1.9962
 >Pre-train validation accuracy: 0.11794
