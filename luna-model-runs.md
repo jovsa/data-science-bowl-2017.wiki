@@ -21,4 +21,9 @@
 
 > Model id: df592dcc-04ef-4ec5-87c2-5ca4229cd1f4 (1490233056)
 > Model run with commit df359a3af10a6e83ac46ce8aa4823a93bc3bba87 reverted. Also seeded np.random with 42 to generated identical batches.
+> Pre-train validation log loss scikit: 1.9814
+> Pre-train validation accuracy: 0.15912
+> Pre-train validation precision: 0.15912
+> Pre-train validation recall: 0.15912
+
 
