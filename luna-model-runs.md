@@ -42,3 +42,7 @@
 >Post-train validation precision: 0.011859
 >Post-train validation recall: 0.011859
 
+#### Model id: 4fe5ace3-31c7-43f4-afde-8de79ffae135 (1490246631)  
+> Model run with Adam optimizer and weighted log loss.
+> Pre-train validation log loss scikit: 2.0433                                                                                                                                    > Pre-train validation accuracy: 0.0953                                                                                                                                           > Pre-train validation precision: 0.0953                                                                                                                                          > Pre-train validation recall: 0.0953 
+> Post-train validation log loss scikit: 0.56491                                                                                                                                  > Post-train validation accuracy: 0.87042                                                                                                                                         > Post-train validation precision: 0.87042                                                                                                                                        > Post-train validation recall: 0.87042
