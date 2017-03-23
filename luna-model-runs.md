@@ -33,3 +33,14 @@
 >Model id: df592dcc-04ef-4ec5-87c2-5ca4229cd1f4
 
 
+>Model id: 189c0de1-2a23-4758-8ffb-f2b9388b59da
+>Pre-train validation log loss scikit: 1.9962
+>Pre-train validation accuracy: 0.11794
+>Pre-train validation precision: 0.11794
+>Pre-train validation recall: 0.11794
+
+>Post-train validation log loss scikit: 34.129
+>Post-train validation accuracy: 0.011859
+>Post-train validation precision: 0.011859
+>Post-train validation recall: 0.011859
+
