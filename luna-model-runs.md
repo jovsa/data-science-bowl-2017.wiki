@@ -31,15 +31,15 @@
 >Post-train validation recall: 0.87042  
 
 #### Model id: 189c0de1-2a23-4758-8ffb-f2b9388b59da (1490239148)  
->This model, the optimisation metric is regular log loss.   
->Pre-train validation log loss scikit: 1.9962   
+>This model, the optimisation metric is regular log loss.  
+>Pre-train validation log loss scikit: 1.9962  
 >Pre-train validation accuracy: 0.11794  
 >Pre-train validation precision: 0.11794  
->Pre-train validation recall: 0.11794
->Post-train validation log loss scikit: 34.129
->Post-train validation accuracy: 0.011859
->Post-train validation precision: 0.011859
->Post-train validation recall: 0.011859
+>Pre-train validation recall: 0.11794  
+>Post-train validation log loss scikit: 34.129  
+>Post-train validation accuracy: 0.011859  
+>Post-train validation precision: 0.011859  
+>Post-train validation recall: 0.011859  
 
 #### Model id: 4fe5ace3-31c7-43f4-afde-8de79ffae135 (1490246631)  
 > Model run with Adam optimizer and weighted log loss.  
