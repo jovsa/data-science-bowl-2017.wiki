@@ -18,7 +18,8 @@ Subsequently, to get tensorflow to use 1 GPU:
 Subsequently, to get tensorflow to use 2 GPU:  
 `CUDA_VISIBLE_DEVICES="0,1" python model.py` 
 
-## Runtimes
-** Rough 
+## Runtimes  
+> Rough   
+
 * luna-model.py [4:56:59]  
 
