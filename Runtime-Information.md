@@ -19,7 +19,9 @@ Subsequently, to get tensorflow to use 2 GPU:
 `CUDA_VISIBLE_DEVICES="0,1" python model.py` 
 
 ## Runtimes  
-> Rough   
+> These times are meant to be used as guidelines of how long it takes to run the following files   
 
-* luna-model.py [4:56:59]  
+### luna-model.py 
+* total time: 4:56:59  
+*   
 
