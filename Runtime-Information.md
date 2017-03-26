@@ -21,7 +21,6 @@ Subsequently, to get tensorflow to use 2 GPU:
 ## Runtimes  
 > These times are meant to be used as guidelines of how long it takes to run the following files   
 
-### luna-model.py 
-* total time: 4:56:59  
-*   
+* luna-model.py (total time: 4:56:59)  
+* luna-model-predict.py (total time: 11:38:58)      
 
