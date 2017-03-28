@@ -37,8 +37,8 @@ Model not saved as the run as killed prematurely.
 > Pre-train validation accuracy: 0.32065  
 > Pre-train validation precision: 0.32065  
 > Pre-train validation recall: 0.32065  
-> Post-train validation log loss scikit: 14.496 
-> Post-train validation accuracy: 0.58031  
+> Post-train validation log loss scikit: 14.496  
+> Post-train validation accuracy: 0.58031    
 > Post-train validation precision: 0.58031  
 > Post-train validation recall: 0.58031  
 
