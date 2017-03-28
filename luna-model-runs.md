@@ -32,4 +32,13 @@ Model not saved as the run as killed prematurely.
 > Pre-train validation precision: 0.12142  
 > Pre-train validation recall: 0.12142  
 
+#### Model id: 8a055b77-a095-4ffa-8c80-c66430bc009d (1490677167)
+> Pre-train validation log loss scikit: 8.5851  
+> Pre-train validation accuracy: 0.32065  
+> Pre-train validation precision: 0.32065  
+> Pre-train validation recall: 0.32065  
+> Post-train validation log loss scikit: 14.496 
+> Post-train validation accuracy: 0.58031  
+> Post-train validation precision: 0.58031  
+> Post-train validation recall: 0.58031  
 
