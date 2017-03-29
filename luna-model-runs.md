@@ -62,7 +62,9 @@ Using learning rate of 1e-3, 4 classes
 > Pre-train validation log loss scikit: 28.725                                                                                                                                                                  
 > Pre-train validation accuracy: 0.16834                                                                                                                                                                        
 > Pre-train validation precision: 0.16834                                                                                                                                                                  
-> Pre-train validation recall: 0.16834     
+> Pre-train validation recall: 0.16834 
+ran for a total of 8986/60000 runs as all curves were flat (including weighted log loss)
+Looks like network didn't learn anything    
 
 Try next:
 * LR: 1e-4, increase batch size 128
