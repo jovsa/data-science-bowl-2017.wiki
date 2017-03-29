@@ -29,7 +29,7 @@ Convnet3D 0.1, weighted log loss loss function, per class breakdown of metrics
 > Post-train validation recall: 0.60095  
 
 #### Model id: 03222e54-efff-49be-af87-03ff4809e75b (1490649714)
-Convnet3D 0.2, stride size 1, 7 classes  
+Convnet3D 0.2, weighted log loss loss function, stride size 1, 7 classes  
 Model not saved as the run as killed prematurely.   
 > Pre-train validation log loss scikit: 17.851  
 > Pre-train validation accuracy: 0.12142  
@@ -37,7 +37,7 @@ Model not saved as the run as killed prematurely.
 > Pre-train validation recall: 0.12142  
 
 #### Model id: 8a055b77-a095-4ffa-8c80-c66430bc009d (1490677167)  
-Convnet3D 0.2, stride size 1, 4 classes
+Convnet3D 0.2, weighted log loss loss function, stride size 1, 4 classes
 > Pre-train validation log loss scikit: 8.5851  
 > Pre-train validation accuracy: 0.32065  
 > Pre-train validation precision: 0.32065  
@@ -48,7 +48,7 @@ Convnet3D 0.2, stride size 1, 4 classes
 > Post-train validation recall: 0.58031  
 
 #### Model id: 9ca33484-231b-475e-812a-71fb6b21fcf7 (1490730549)  
-First vgg model, learning rate 1e-4, 4 classes
+First VGG-16 model, weighted log loss loss function, learning rate 1e-4, 4 classes
 > Pre-train validation log loss scikit: 22.419  
 > Pre-train validation accuracy: 0.3509  
 > Pre-train validation precision: 0.3509  
@@ -57,7 +57,8 @@ First vgg model, learning rate 1e-4, 4 classes
 
 
 #### Model id: 9678da44-245d-4ec3-9e18-55df23f1c7c0 (1490748426)  
-Using learning rate of 1e-3, 4 classes
+VGG-16, weighted log loss loss function  
+Using learning rate of 1e-3, 4 classes  
 > Pre-train validation log loss scikit: 28.725                                                                                                                                                                  
 > Pre-train validation accuracy: 0.16834                                                                                                                                                                        
 > Pre-train validation precision: 0.16834                                                                                                                                                                  
