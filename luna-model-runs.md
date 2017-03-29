@@ -67,11 +67,11 @@ ran for a total of 8986/60000 runs as all curves were flat (including weighted l
 Looks like network didn't learn anything  
 
 #### Model id: 4a41bdab-8ccc-450c-9fda-7dfa7d8da298 (1490796312)
-convnet3D_v0.1 on class = 7 and stride of [1,3,3,3,1]
-> Pre-train validation log loss scikit: 1.4384
-> Pre-train validation accuracy: 0.24743
-> Pre-train validation precision: 0.24743
-> Pre-train validation recall: 0.24743
+convnet3D_v0.1 on class = 7 and stride of [1,3,3,3,1]  
+> Pre-train validation log loss scikit: 1.4384  
+> Pre-train validation accuracy: 0.24743  
+> Pre-train validation precision: 0.24743   
+> Pre-train validation recall: 0.24743  
   
 
 Try next:
