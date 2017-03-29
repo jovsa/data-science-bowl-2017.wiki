@@ -75,7 +75,7 @@ convnet3D_v0.1 on class = 7 and stride of [1,3,3,3,1]
   
 
 Try next:
-* LR: 1e-4,<s> increase batch size 128</s> 
+* LR: 1e-4, <s>increase batch size 128</s> (cannot use a batch size of above 64, see notes #1 below). 
 * LR: 1e-4, VGG-16, 7 classes, batch size depends on previous step
 
 Notes:
