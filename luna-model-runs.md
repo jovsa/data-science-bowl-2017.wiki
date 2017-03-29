@@ -76,6 +76,7 @@ convnet3D_v0.1 on class = 7 and stride of [1,3,3,3,1]
 > Post-train validation accuracy: 0.74099  
 > Post-train validation precision: 0.74099  
 > Post-train validation recall: 0.74099  
+> Total Time usage: 1:01:49  
   
 
 Try next:
