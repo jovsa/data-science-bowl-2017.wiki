@@ -79,8 +79,12 @@ convnet3D_v0.1 on class = 4 and stride of [1,3,3,3,1]
 > Total Time usage: 1:01:49  
   
 #### ModelId: 851d7a61-2f58-4df7-aad8-eb9d0cfdc46f commit 2d283d71125fa578ddbcff66928ad022237a985  
-Removed last 6 convolutional layers  
+VGG-16, Removed last 6 convolutional layers, 4 classes, stride size = 1, weighted log loss  
 Model killed early | 1371/60000 [1:29:11<62:45:12,  3.85s/it] caused curves had flattened out  
+
+
+#### ModelId: commit 1a183833dc1338ea25aefdce019a8592296bfc85  
+VGG-16, Removed last 6 convolutional layers, 4 classes, stride size = 3, weighted log loss  
 
 Try next:
 * LR: 1e-4, <s>increase batch size 128</s> (cannot use a batch size of above 64, see notes #1 below). 
