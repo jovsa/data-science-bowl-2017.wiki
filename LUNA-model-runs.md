@@ -106,6 +106,15 @@ Step 9000
 
 Note: Model overtrains at 10000 steps. Do not run this model more than 9000 steps.  
 
+
+
+
+
+
+
+
+***
+
 Notes:
 * Batch size of 64 is too big to fit into memory.  
 
