@@ -64,10 +64,18 @@ Using learning rate of 1e-3, 4 classes
 > Pre-train validation precision: 0.16834                                                                                                                                                                  
 > Pre-train validation recall: 0.16834 
 ran for a total of 8986/60000 runs as all curves were flat (including weighted log loss)
-Looks like network didn't learn anything    
+Looks like network didn't learn anything  
+
+#### Model id: 4a41bdab-8ccc-450c-9fda-7dfa7d8da298 (1490796312)
+convnet3D_v0.1 on class = 7 and stride of [1,3,3,3,1]
+> Pre-train validation log loss scikit: 1.4384
+> Pre-train validation accuracy: 0.24743
+> Pre-train validation precision: 0.24743
+> Pre-train validation recall: 0.24743
+  
 
 Try next:
-* LR: 1e-4, increase batch size 128
+* LR: 1e-4,<s> increase batch size 128</s> 
 * LR: 1e-4, VGG-16, 7 classes, batch size depends on previous step
 
 Notes:
