@@ -106,12 +106,8 @@ Step 9000
 
 Note: Model overtrains at 10000 steps. Do not run this model more than 9000 steps.  
 
-
-
-
-
-
-
+#### Model id: 107229bc-3fe7-4bfc-b37f-0c0342c008b8 commit 457ffabbf5089f7ce0988d50cda54a69318d758e 
+VGG-16, Removed last 6 convolutional layers, Removed duplicate convolutional layers from layer 1-3, Reduced num_filters by half to 32, 64, 128 in first 3 convolutional layers, 4 classes, stride size = 3, weighted log loss  
 
 ***
 
