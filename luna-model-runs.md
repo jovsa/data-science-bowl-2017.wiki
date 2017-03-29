@@ -53,8 +53,8 @@ First VGG-16 model, weighted log loss loss function, learning rate 1e-4, 4 class
 > Pre-train validation accuracy: 0.3509  
 > Pre-train validation precision: 0.3509  
 > Pre-train validation recall: 0.3509  
-Ran for a total of 3662/60000 runs as all curves were flat
-
+Ran for a total of 3662/60000 runs as all curves were flat (including weighted log loss)
+Looks like network didnt learn anything
 
 #### Model id: 9678da44-245d-4ec3-9e18-55df23f1c7c0 (1490748426)  
 VGG-16, weighted log loss loss function  
