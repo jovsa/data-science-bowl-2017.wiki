@@ -103,6 +103,7 @@ Step 9000
 > Validation accuracy: 0.58052                                                                                                                                                                               
 > Validation precision: 0.58052                                                                                                                                                                              
 > Validation recall: 0.58052  
+
 Note: Model overtrains at 10000 steps. Do not run this model more than 9000 steps.  
 
 Notes:
