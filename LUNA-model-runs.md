@@ -128,6 +128,14 @@ VGG-16, Removed last 6 convolutional layers, Removed duplicate convolutional lay
 > Pre-train validation precision: 0.19029  
 > Pre-train validation recall: 0.19029  
 
+Step 12000
+> Validation log loss scikit: 27.314                                                                                                                                                                          
+> Validation accuracy: 0.20917                                                                                                                                                                                
+> Validation precision: 0.20917                                                                                                                                                                               
+> Validation recall: 0.20917
+Killed model early as curves flattened out | 12197/60000 [23:25<1:09:51, 11.41it/s]
+
+
 ***
 
 Notes:
