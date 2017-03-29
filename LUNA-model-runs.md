@@ -190,6 +190,19 @@ stride = 3
 filter_size = 3
 num_classes = 4
 L2 regularization = 0.1
+
+> Pre-train validation log loss scikit: 1.4399
+> Pre-train validation accuracy: 0.23541
+> Pre-train validation precision: 0.23541
+> Pre-train validation recall: 0.23541
+
+Step 16000
+> Validation log loss scikit: 1.0976                                                                                                                                                                          
+> Validation accuracy: 0.58052                                                                                                                                                                                
+> Validation precision: 0.58052                                                                                                                                                                               
+> Validation recall: 0.58052 
+
+Model killed early as it overfit after 3.5k steps
 ***
 
 Notes:
