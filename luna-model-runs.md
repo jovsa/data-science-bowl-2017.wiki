@@ -71,7 +71,7 @@ Try next:
 * LR: 1e-4, VGG-16, 7 classes, batch size depends on previous step
 
 Notes:
-* Batch size of 100 is too big to fit into memory.  
+* Batch size of 64 is too big to fit into memory.  
 
 
 
