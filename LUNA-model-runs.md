@@ -163,6 +163,19 @@ Step 45000
 > Validation recall: 0.7598  
 
 Killed early as curves flattened out | 45483/60000 [1:03:08<14:56, 16.19it/s]
+Note: This model heavily overfits training data as training log loss is around 0.02 but validation is not
+
+#### Model id: 24816916-551c-4ed1-b05c-f8c55b41cc0f commit ca54ad592178482f06859e94ff78ab4ff2db85ba
+3 conv layers num_filters 16, 32, 34
+3 dense layers num_outputs 4k, 4k, 1k
+stride = 3
+filter_size = 3
+num_classes = 4
+> Pre-train validation log loss scikit: 10.742
+> Pre-train validation accuracy: 0.33696
+> Pre-train validation precision: 0.33696
+> Pre-train validation recall: 0.33696
+
 ***
 
 Notes:
