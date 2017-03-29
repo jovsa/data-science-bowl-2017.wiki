@@ -156,6 +156,13 @@ VGG-16 model matching layers from model id: 4a41bdab-8ccc-450c-9fda-7dfa7d8da298
 > Pre-train validation precision: 0.1865  
 > Pre-train validation recall: 0.1865  
 
+Step 45000
+> Validation log loss scikit: 0.63134                                                                                                                                                                         
+> Validation accuracy: 0.7598                                                                                                                                                                                 
+> Validation precision: 0.7598                                                                                                                                                                                
+> Validation recall: 0.7598  
+
+Killed early as curves flattened out | 45483/60000 [1:03:08<14:56, 16.19it/s]
 ***
 
 Notes:
