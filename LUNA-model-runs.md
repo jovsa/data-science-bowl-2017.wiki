@@ -176,6 +176,12 @@ num_classes = 4
 > Pre-train validation precision: 0.33696  
 > Pre-train validation recall: 0.33696  
 
+Step 10000  
+> Validation log loss scikit: 14.488                                                                     
+> Validation accuracy: 0.58052                                                                                                                                                                                
+> Validation precision: 0.58052                                                                                                                                                                               
+> Validation recall: 0.58052  
+Killed model early as curves flattened out | 10720/60000 [18:35<1:04:40, 12.70it/s]
 ***
 
 Notes:
