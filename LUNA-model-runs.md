@@ -78,6 +78,10 @@ convnet3D_v0.1 on class = 4 and stride of [1,3,3,3,1]
 > Post-train validation recall: 0.74099  
 > Total Time usage: 1:01:49  
   
+#### ModelId: 851d7a61-2f58-4df7-aad8-eb9d0cfdc46f
+commit 2d283d71125fa578ddbcff66928ad022237a985
+Removed last 6 convolutional layers
+
 
 Try next:
 * LR: 1e-4, <s>increase batch size 128</s> (cannot use a batch size of above 64, see notes #1 below). 
