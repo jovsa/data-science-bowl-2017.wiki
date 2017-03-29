@@ -151,6 +151,10 @@ Killed model early as curves flattened out | 16000/60000 [32:44<1:11:34, 10.25it
 
 #### Model id: fbec47c1-4d2b-443e-9f84-1ecd15f7c9d1 commit 1e1f7db26a58dac15b0d0d42e8e5391220f94701
 VGG-16 model matching layers from model id: 4a41bdab-8ccc-450c-9fda-7dfa7d8da298  
+> Pre-train validation log loss scikit: 1.4251  
+> Pre-train validation accuracy: 0.1865  
+> Pre-train validation precision: 0.1865  
+> Pre-train validation recall: 0.1865  
 
 ***
 
