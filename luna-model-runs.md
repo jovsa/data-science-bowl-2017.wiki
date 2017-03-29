@@ -1,9 +1,11 @@
 #### Model id: e03f0475-091e-4821-862e-ae5303d670c8 (1489718083)  
+Convnet3D 0.1, log loss loss function
 > Pre-train validation log loss: 0.98835  
 > Post-train validation log loss: 0.25396  
 > Total Time usage: 1:19:21  
 
 #### Model id: 3ac0a07d-9264-487a-b730-7c8a04557706 (1490423488)  
+Convnet3D 0.1, weighted log loss loss function
 > Pre-train validation log loss scikit: 2.0256  
 > Pre-train validation accuracy: 0.17483  
 > Pre-train validation precision: 0.17483  
@@ -15,7 +17,8 @@
 > Model id: 3ac0a07d-9264-487a-b730-7c8a04557706  
 > Total Time usage: 4:56:59  
 
-#### Model id: 2d74f976-3db3-44f0-888e-098fde22fa0c (1490571635)
+#### Model id: 2d74f976-3db3-44f0-888e-098fde22fa0c (1490571635)  
+Convnet3D 0.1, weighted log loss loss function, per class breakdown of metrics
 > Pre-train validation log loss scikit: 2.046  
 > Pre-train validation accuracy: 0.13402  
 > Pre-train validation precision: 0.13402  
