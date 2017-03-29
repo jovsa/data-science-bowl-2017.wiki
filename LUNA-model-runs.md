@@ -136,6 +136,10 @@ Step 12000
 Killed model early as curves flattened out | 12197/60000 [23:25<1:09:51, 11.41it/s]
 
 ####Model id: 6240a8ee-bafd-4089-a351-1f0a43f332fe commit 7d4425d7472868a5b517e1725b093dcce2bb8eb0
+> Pre-train validation log loss scikit: 21.754  
+> Pre-train validation accuracy: 0.33066  
+> Pre-train validation precision: 0.33066  
+> Pre-train validation recall: 0.33066  
 
 ***
 
