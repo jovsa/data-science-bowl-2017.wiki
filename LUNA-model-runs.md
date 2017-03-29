@@ -78,12 +78,12 @@ convnet3D_v0.1 on class = 4 and stride of [1,3,3,3,1]
 > Post-train validation recall: 0.74099  
 > Total Time usage: 1:01:49  
   
-#### ModelId: 851d7a61-2f58-4df7-aad8-eb9d0cfdc46f commit 2d283d71125fa578ddbcff66928ad022237a985  
+#### Model id: 851d7a61-2f58-4df7-aad8-eb9d0cfdc46f commit 2d283d71125fa578ddbcff66928ad022237a985  
 VGG-16, Removed last 6 convolutional layers, 4 classes, stride size = 1, weighted log loss  
 Model killed early | 1371/60000 [1:29:11<62:45:12,  3.85s/it] caused curves flattened out  
 
 
-#### ModelId: cdbd2c2d-cb90-4172-9cb9-f7ca08b82fa8 commit 1a183833dc1338ea25aefdce019a8592296bfc85  
+#### Model id: cdbd2c2d-cb90-4172-9cb9-f7ca08b82fa8 commit 1a183833dc1338ea25aefdce019a8592296bfc85  
 VGG-16, Removed last 6 convolutional layers, 4 classes, stride size = 3, weighted log loss  
 > Pre-train validation log loss scikit: 23.832  
 > Pre-train validation accuracy: 0.20652  
@@ -91,7 +91,8 @@ VGG-16, Removed last 6 convolutional layers, 4 classes, stride size = 3, weighte
 > Pre-train validation recall: 0.20652  
 Model killed early | 21521/60000 [45:21<1:20:43,  7.94it/s] cause curves flattened out
 
-#### ModelId:
+#### Model id: commit commit f70876d7ddd4413db48bee4ab32400934e5396ba
+VGG-16, Removed last 6 convolutional layers, Removed duplicate convolutional layers from layer 1-3, 4 classes, stride size = 3, weighted log loss  
 
 
 
