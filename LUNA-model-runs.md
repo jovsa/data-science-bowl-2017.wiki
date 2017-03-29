@@ -91,7 +91,7 @@ VGG-16, Removed last 6 convolutional layers, 4 classes, stride size = 3, weighte
 > Pre-train validation recall: 0.20652  
 Model killed early | 21521/60000 [45:21<1:20:43,  7.94it/s] cause curves flattened out
 
-#### Model id: commit commit f70876d7ddd4413db48bee4ab32400934e5396ba
+#### Model id: 9e923884-2436-4b41-9b2b-bdf3ead5d220 commit f70876d7ddd4413db48bee4ab32400934e5396ba
 VGG-16, Removed last 6 convolutional layers, Removed duplicate convolutional layers from layer 1-3, 4 classes, stride size = 3, weighted log loss  
 
 
