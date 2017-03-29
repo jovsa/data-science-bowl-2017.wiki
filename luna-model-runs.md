@@ -69,3 +69,9 @@ Looks like network didn't learn anything
 Try next:
 * LR: 1e-4, increase batch size 128
 * LR: 1e-4, VGG-16, 7 classes, batch size depends on previous step
+
+Notes:
+* Batch size of 100 is too big to fit into memory.  
+
+
+
