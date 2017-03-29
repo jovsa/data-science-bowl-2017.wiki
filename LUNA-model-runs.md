@@ -171,10 +171,10 @@ Note: This model heavily overfits training data as training log loss is around 0
 stride = 3
 filter_size = 3
 num_classes = 4
-> Pre-train validation log loss scikit: 10.742
-> Pre-train validation accuracy: 0.33696
-> Pre-train validation precision: 0.33696
-> Pre-train validation recall: 0.33696
+> Pre-train validation log loss scikit: 10.742  
+> Pre-train validation accuracy: 0.33696  
+> Pre-train validation precision: 0.33696  
+> Pre-train validation recall: 0.33696  
 
 ***
 
