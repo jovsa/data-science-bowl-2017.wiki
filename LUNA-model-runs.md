@@ -108,6 +108,11 @@ Note: Model overtrains at 10000 steps. Do not run this model more than 9000 step
 
 #### Model id: 107229bc-3fe7-4bfc-b37f-0c0342c008b8 commit 457ffabbf5089f7ce0988d50cda54a69318d758e 
 VGG-16, Removed last 6 convolutional layers, Removed duplicate convolutional layers from layer 1-3, Reduced num_filters by half to 32, 64, 128 in first 3 convolutional layers, 4 classes, stride size = 3, weighted log loss  
+> Pre-train validation log loss scikit: 22.214  
+> Pre-train validation accuracy: 0.19143  
+> Pre-train validation precision: 0.19143  
+> Pre-train validation recall: 0.19143  
+
 
 ***
 
