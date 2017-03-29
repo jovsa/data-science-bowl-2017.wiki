@@ -119,6 +119,15 @@ Step 11000
 > Validation precision: 0.20917  
 > Validation recall: 0.20917  
 Killed model early as curves flattened out | 11965/60000 [21:18<1:09:01, 11.60it/s]
+
+#### Model id: 8289a9f1-6024-462b-9319-e91fb051a376 commit 8a4c0bb231b681183530e4670d5bc38cb42d6379
+VGG-16, Removed last 6 convolutional layers, Removed duplicate convolutional layers from layer 1-3, Reduce size of dense layers by half, 4 classes, stride size = 3, weighted log loss  
+
+> Pre-train validation log loss scikit: 22.84  
+> Pre-train validation accuracy: 0.19029  
+> Pre-train validation precision: 0.19029  
+> Pre-train validation recall: 0.19029  
+
 ***
 
 Notes:
