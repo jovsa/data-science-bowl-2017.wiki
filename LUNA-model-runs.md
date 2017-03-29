@@ -98,12 +98,6 @@ VGG-16, Removed last 6 convolutional layers, Removed duplicate convolutional lay
 > Pre-train validation precision: 0.18414  
 > Pre-train validation recall: 0.18414  
 
-
-
-Try next:
-* LR: 1e-4, <s>increase batch size 128</s> (cannot use a batch size of above 64, see notes #1 below). 
-* LR: 1e-4, VGG-16, 7 classes, batch size depends on previous step
-
 Notes:
 * Batch size of 64 is too big to fit into memory.  
 
