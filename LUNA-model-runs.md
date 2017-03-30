@@ -11,3 +11,4 @@ class weights: sum(freq)/freq [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0
 optimized on softmax_cross_entropy instead of weighted_log_loss  
 > Model performs well in terms of accuracy, precision, recall, specificity  
 > Log loss really high  
+> Converged after about 50k steps
