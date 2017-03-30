@@ -1,1 +1,8 @@
 #### Model id: 9067c9d5-5247-4f9c-8fe7-760a14435c0a
+class weights : 1000/freq
+
+#### Model id: dc477d82-f6db-4971-a1bb-ffb0a8b7fd37
+class weights: freq/sum(freq)
+
+#### Model id: 58049def-43ac-4857-b75a-9e956f0e5f7c
+class weights: sum(freq)/freq [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0]
