@@ -12,3 +12,6 @@ optimized on softmax_cross_entropy instead of weighted_log_loss
 > Model performs well in terms of accuracy, precision, recall, specificity  
 > Log loss really high  
 > Converged after about 50k steps
+
+#### Model id: 09dc3a07-fbeb-4c86-8f79-39cddccdd84c
+optimized on weighted_softmax_cross_entropy where weight is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] based on y_label for that example
