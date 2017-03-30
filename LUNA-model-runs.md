@@ -6,3 +6,6 @@ class weights: freq/sum(freq)
 
 #### Model id: 58049def-43ac-4857-b75a-9e956f0e5f7c
 class weights: sum(freq)/freq [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0]
+
+#### Model id: fe41dc8d-0881-4c45-ab6f-fa16a807b118
+optimized on softmax_cross_entropy instead of weighted_log_loss
