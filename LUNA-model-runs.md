@@ -1,14 +1,17 @@
 #### Model id: 9067c9d5-5247-4f9c-8fe7-760a14435c0a
+Loss fn: weighted_log_loss  
 class weights : 1000/freq
 
 #### Model id: dc477d82-f6db-4971-a1bb-ffb0a8b7fd37
+Loss fn: weighted_log_loss  
 class weights: freq/sum(freq)
 
 #### Model id: 58049def-43ac-4857-b75a-9e956f0e5f7c
+Loss fn: weighted_log_loss  
 class weights: sum(freq)/freq [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0]
 
 #### Model id: fe41dc8d-0881-4c45-ab6f-fa16a807b118  
-optimized on softmax_cross_entropy instead of weighted_log_loss  
+Loss fn: softmax_cross_entropy instead of weighted_log_loss  
 > Model performs well in terms of accuracy, precision, recall, specificity  
 > Log loss really high  
 > Converged after about 50k steps
@@ -17,7 +20,7 @@ optimized on softmax_cross_entropy instead of weighted_log_loss
 Same model as previous run, mistake
 
 #### Model id: 0c37cda6-779a-4bfd-8c7f-253ff3fbe1d8
-Loss function: weighted_softmax_cross_entropy  
+Loss fn: weighted_softmax_cross_entropy  
 W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] based on y_label for that example   
 > Performance vs prev model:  
 > weighted_cross_entropy - slightly better  
@@ -27,7 +30,7 @@ W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] 
 > specificity - same  
 
 #### Model id: 326d83e6-c870-4639-812c-e64857ca0286
-Loss function: sparse_softmax_cross_entropy  
+Loss fn: sparse_softmax_cross_entropy  
 W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] based on y_label for that example   
 > Performance vs prev model:  
 > weighted_cross_entropy -   
