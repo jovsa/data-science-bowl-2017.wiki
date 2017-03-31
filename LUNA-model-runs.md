@@ -19,7 +19,7 @@ Same model as previous run, mistake
 #### Model id: 0c37cda6-779a-4bfd-8c7f-253ff3fbe1d8
 Loss function: weighted_softmax_cross_entropy  
 W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] based on y_label for that example   
-Performance vs prev model:  
+> Performance vs prev model:  
 > weighted_cross_entropy - slightly better  
 > accuracy - slightly worse  
 > recall - higher for classes 2-3 and lower for class 0  
@@ -29,3 +29,9 @@ Performance vs prev model:
 #### Model id: 326d83e6-c870-4639-812c-e64857ca0286
 Loss function: sparse_softmax_cross_entropy  
 W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] based on y_label for that example   
+> Performance vs prev model:  
+> weighted_cross_entropy -   
+> accuracy -   
+> recall -   
+> precision -   
+> specificity -   
