@@ -18,3 +18,4 @@ Same model as previous run, mistake
 
 #### Model id: 0c37cda6-779a-4bfd-8c7f-253ff3fbe1d8
 optimized on weighted_softmax_cross_entropy where weight is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] based on y_label for that example
+> Model performs slightly worse than just training on softmax_cross_entropy loss  
