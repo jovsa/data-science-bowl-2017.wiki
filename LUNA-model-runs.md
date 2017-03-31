@@ -31,10 +31,13 @@ W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] 
 
 #### Model id: 326d83e6-c870-4639-812c-e64857ca0286
 Loss fn: sparse_softmax_cross_entropy  
-W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] based on y_label for that example   
 > Performance vs prev model:  
-> weighted_cross_entropy -   
-> accuracy -   
-> recall -   
-> precision -   
-> specificity -   
+> weighted_cross_entropy - same as model trained on softmax_cross_entropy   
+> accuracy - same as model trained on softmax_cross_entropy
+> recall - same as model trained on softmax_cross_entropy
+> precision - same as model trained on softmax_cross_entropy  
+> specificity - same as model trained on softmax_cross_entropy  
+
+#### Model id: 
+Loss fn: weighted_sparse_softmax_cross_entropy  
+W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] based on y_label for that example     
