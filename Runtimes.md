@@ -1,4 +1,3 @@
-## Runtimes  
 > These times are meant to be used as guidelines of how long it takes to run the following files   
 
 For CHUNK_SIZE = 48
