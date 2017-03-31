@@ -38,6 +38,12 @@ Loss fn: sparse_softmax_cross_entropy
 > precision - same as model trained on softmax_cross_entropy  
 > specificity - same as model trained on softmax_cross_entropy  
 
-#### Model id: 
+#### Model id: 52ce7abc-89ee-451e-87ee-0371325042ee
 Loss fn: weighted_sparse_softmax_cross_entropy  
-W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] based on y_label for that example     
+W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] based on y_label for that example  
+> Performance vs prev model:  
+> weighted_cross_entropy -    
+> accuracy - 
+> recall - 
+> precision -   
+> specificity -     
