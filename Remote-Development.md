@@ -20,6 +20,7 @@ _alternatively, to connect to a port_
 * Jovan computer: 
   * Mounting:  
 `sudo sshfs -o allow_other,default_permissions,IdentityFile=~/.ssh/id_rsa plexadmin@ml-box-gpu.eastus.cloudapp.azure.com:/kaggle/dev/jovan/ ~/sshfs/`  
+
  * Unmounting:  
 `sudo diskutil unmount ~/sshfs/`   
 
