@@ -4,3 +4,6 @@
 * Model killed prematurely (7290/60000) as validation curves were flat.  
 
 
+### Model id: 8db47e57-62c6-470d-92c9-0035b32943b1
+(c7206ebf978345086ca8eac28af287d9784aee12)  
+* Optimized using softmax_cross_entrophy
