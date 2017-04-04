@@ -12,12 +12,24 @@
 
 
 ***
-
+## XGBOOST
 ### Run 1:
-NUM_BINS_3 = 10
-NUM_BINS_2 = 10
-NUM_BINS_1 = 10
-NUM_BINS_0 = 10
+NUM_BINS_3 = 10  
+NUM_BINS_2 = 10  
+NUM_BINS_1 = 10  
+NUM_BINS_0 = 10  
+validation_0-logloss:0.58225  
+Post-trian validation log loss: 0.5838319561311177   
+Output file: - (error out)
+
+
+### Run 2:
+NUM_BINS_3 = 10  
+NUM_BINS_2 = 10  
+NUM_BINS_1 = 10  
+NUM_BINS_0 = 10  
+    
+ 
 
 
 
