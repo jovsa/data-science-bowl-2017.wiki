@@ -8,3 +8,17 @@
 (c7206ebf978345086ca8eac28af287d9784aee12)  
 * Optimized using softmax_cross_entrophy
 * Model killed prematurely (21428/60000) as validation curves ossolating up and down.  
+
+
+
+***
+
+### Run 1:
+NUM_BINS_3 = 10
+NUM_BINS_2 = 10
+NUM_BINS_1 = 10
+NUM_BINS_0 = 10
+
+
+
+
