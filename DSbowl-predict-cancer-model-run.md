@@ -27,7 +27,10 @@ Output file: - (error out)
 NUM_BINS_3 = 1000   
 NUM_BINS_2 = 1000  
 NUM_BINS_1 = 1000   
-NUM_BINS_0 = 1000  
+NUM_BINS_0 = 1000
+validation_0-logloss:0.573762                
+Post-trian validation log loss: 0.5753914003925664    
+  
     
  
 
