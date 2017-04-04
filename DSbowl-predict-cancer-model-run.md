@@ -52,4 +52,12 @@ validation_0-logloss:0.576455
 Post-trian validation log loss: 0.5764571995607444              
 
 
+### Run 5:
+NUM_BINS_3 = 20   
+NUM_BINS_2 = 20  
+NUM_BINS_1 = 20     
+NUM_BINS_0 = 20  
+validation_0-logloss:                   
+Post-trian validation log loss: 
+Added treshold of 0.6              
 
