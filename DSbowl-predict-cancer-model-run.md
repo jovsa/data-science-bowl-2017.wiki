@@ -61,3 +61,22 @@ validation_0-logloss:
 Post-trian validation log loss:   
 Added treshold of 0.6              
 
+
+### Run 6:
+NUM_BINS_3 = 20   
+NUM_BINS_2 = 20  
+NUM_BINS_1 = 20     
+NUM_BINS_0 = 20  
+TRESHOLD_3 = 0.97  
+TRESHOLD_2 = 0.70  
+TRESHOLD_1 = 0.70  
+TRESHOLD_0 = 0.70   
+validation_0-logloss:0.571444          
+Post-trian validation log loss: 0.5714552550443581   
+Generated submission file: /kaggle/dev/data-science-bowl-2017-data/submissions/submission-1491335823.csv    
+
+
+
+
+
+
