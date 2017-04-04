@@ -58,6 +58,6 @@ NUM_BINS_2 = 20
 NUM_BINS_1 = 20     
 NUM_BINS_0 = 20  
 validation_0-logloss:                   
-Post-trian validation log loss: 
+Post-trian validation log loss:   
 Added treshold of 0.6              
 
