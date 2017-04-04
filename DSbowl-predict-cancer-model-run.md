@@ -26,7 +26,7 @@ Output file: - (error out)
 ### Run 2:
 NUM_BINS_3 = 1000   
 NUM_BINS_2 = 1000  
-NUM_BINS_1 = 1000 
+NUM_BINS_1 = 1000   
 NUM_BINS_0 = 1000  
     
  
