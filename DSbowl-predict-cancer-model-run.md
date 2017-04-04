@@ -46,8 +46,8 @@ Post-trian validation log loss: 0.5928139481161322
 ### Run 4:
 NUM_BINS_3 = 20   
 NUM_BINS_2 = 20  
-NUM_BINS_1 = 20   
-NUM_BINS_0 = 20
+NUM_BINS_1 = 20     
+NUM_BINS_0 = 20  
 validation_0-logloss:0.576455                   
 Post-trian validation log loss: 0.5764571995607444              
 
