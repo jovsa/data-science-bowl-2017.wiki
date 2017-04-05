@@ -123,5 +123,118 @@ Generated submission file: /kaggle/dev/data-science-bowl-2017-data/submissions/s
 commit: 9b0d0a7  
 Note: Changed source to unsegmented data.  
 
+### Run 10:
+NUM_BINS_3 = 50   
+NUM_BINS_2 = 50  
+NUM_BINS_1 = 50     
+NUM_BINS_0 = 50  
+TRESHOLD_3 = 0.70  
+TRESHOLD_2 = 0.70  
+TRESHOLD_1 = 0.70  
+TRESHOLD_0 = 0.70   
+validation_0-logloss: 0.693147    
+Post-trian validation log loss: 0.6931471824645996                   
+Generated submission file: - 
+commit: 8365808  
+Note: Changed source to segmented data.  
+
+
+### Run 11:
+NUM_BINS_3 = 10   
+NUM_BINS_2 = 10  
+NUM_BINS_1 = 10     
+NUM_BINS_0 = 10  
+TRESHOLD_3 = 0.90  
+TRESHOLD_2 = 0.70  
+TRESHOLD_1 = 0.70  
+TRESHOLD_0 = 0.70   
+validation_0-logloss: 0.575193 
+Post-trian validation log loss: 0.5751971660447972       
+Generated submission file: /kaggle/dev/data-science-bowl-2017-data/submissions/submission-1491367413.csv
+commit: f443628  
+Note: Changed source to segmented data.  
+
+
+### Run 12:
+NUM_BINS_3 = 10   
+NUM_BINS_2 = 10  
+NUM_BINS_1 = 10     
+NUM_BINS_0 = 10  
+TRESHOLD_3 = 0.50  
+TRESHOLD_2 = 0.50  
+TRESHOLD_1 = 0.50  
+TRESHOLD_0 = 0.50
+validation_0-logloss:0.576568 
+Post-trian validation log loss: 0.5765678516988243       
+Generated submission file: /kaggle/dev/data-science-bowl-2017-data/submissions/submission-1491368064.csv      
+commit: 6fa9e9f  
+Note: Changed source to un segmented data. 
+
+### Run 13:
+NUM_BINS_3 = 300   
+NUM_BINS_2 = 300  
+NUM_BINS_1 = 300     
+NUM_BINS_0 = 300  
+TRESHOLD_3 = 0.50  
+TRESHOLD_2 = 0.50  
+TRESHOLD_1 = 0.50  
+TRESHOLD_0 = 0.50
+validation_0-logloss:0.574568   
+Post-trian validation log loss: 0.5745841370629413          
+commit: 8775199  
+Generated submission file: /kaggle/dev/data-science-bowl-2017-data/submissions/submission-1491368974.csv    
+Note: Changed source to un segmented data. 
+
+### Run 14:
+NUM_BINS_3 = 10   
+NUM_BINS_2 = 10  
+NUM_BINS_1 = 10     
+NUM_BINS_0 = 10  
+TRESHOLD_3 = 0.20  
+TRESHOLD_2 = 0.20  
+TRESHOLD_1 = 0.20  
+TRESHOLD_0 = 0.20
+validation_0-logloss:0.574655   
+Post-trian validation log loss: 0.5746984792074987 
+commit: f69500a    
+Generated submission file: /kaggle/dev/data-science-bowl-2017-data/submissions/submission-1491369849.csv   
+Note: Changed source to un segmented data.   
+
+
+### Run 15:
+NUM_BINS_3 = 100   
+NUM_BINS_2 = 100  
+NUM_BINS_1 = 100     
+NUM_BINS_0 = 10 0 
+TRESHOLD_3 = 0.00  
+TRESHOLD_2 = 0.00  
+TRESHOLD_1 = 0.00  
+TRESHOLD_0 = 0.00
+validation_0-logloss:0.573951  
+Post-trian validation log loss: 0.5739569109997579                            
+commit: 767340a    
+Generated submission file: /kaggle/dev/data-science-bowl-2017-data/submissions/submission-1491373452.csv   
+Note: Changed source to un segmented data.     
+
+
+
+### Run 16:
+NUM_BINS_3 = 10000   
+NUM_BINS_2 = 100  
+NUM_BINS_1 = 100     
+NUM_BINS_0 = 100 
+TRESHOLD_3 = 0.00  
+TRESHOLD_2 = 0.00  
+TRESHOLD_1 = 0.00  
+TRESHOLD_0 = 0.00
+validation_0-logloss: 
+Post-trian validation log loss:                          
+commit: 8306a78    
+Generated submission file:  
+Note: Changed source to un segmented data. 
+
+
+
+
 
 
