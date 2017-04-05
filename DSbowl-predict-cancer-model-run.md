@@ -92,6 +92,20 @@ commit: 3aaf676
 Note: Changed source to unsegmented data.  
 
 
+### Run 8:
+NUM_BINS_3 = 10   
+NUM_BINS_2 = 10  
+NUM_BINS_1 = 10     
+NUM_BINS_0 = 10  
+TRESHOLD_3 = 0.97  
+TRESHOLD_2 = 0.70  
+TRESHOLD_1 = 0.70  
+TRESHOLD_0 = 0.70   
+validation_0-logloss:              
+Post-trian validation log loss:  
+Generated submission file: 
+commit: f590524  
+Note: Changed source to unsegmented data.  
 
 
 
