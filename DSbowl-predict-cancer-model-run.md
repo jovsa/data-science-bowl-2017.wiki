@@ -231,7 +231,23 @@ validation_0-logloss:
 Post-trian validation log loss:                          
 commit: 8306a78    
 Generated submission file:  
-Note: Changed source to un segmented data. 
+Note: Changed source to un segmented data.
+ERROR: MEMORY ERROR  
+
+### Run 17:
+NUM_BINS_3 = 1000   
+NUM_BINS_2 = 100  
+NUM_BINS_1 = 100     
+NUM_BINS_0 = 100 
+TRESHOLD_3 = 0.00  
+TRESHOLD_2 = 0.00  
+TRESHOLD_1 = 0.00  
+TRESHOLD_0 = 0.00
+validation_0-logloss: 
+Post-trian validation log loss:                          
+commit: 8ccf3b2    
+Generated submission file:  
+Note: Changed source to un segmented data.
 
 
 
