@@ -117,9 +117,9 @@ TRESHOLD_3 = 0.97
 TRESHOLD_2 = 0.70  
 TRESHOLD_1 = 0.70  
 TRESHOLD_0 = 0.70   
-validation_0-logloss:        
-Post-trian validation log loss: 
-Generated submission file:   
+validation_0-logloss:0.693147    
+Post-trian validation log loss: 0.6931471824645996                    
+Generated submission file: /kaggle/dev/data-science-bowl-2017-data/submissions/submission-1491361075.csv 
 commit: 9b0d0a7  
 Note: Changed source to unsegmented data.  
 
