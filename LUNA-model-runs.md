@@ -48,5 +48,11 @@ W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] 
 > precision -   
 > specificity -     
 
-#### Model id:
-Ensemble models 09dc3a07-fbeb-4c86-8f79-39cddccdd84c, 0c37cda6-779a-4bfd-8c7f-253ff3fbe1d8
+#### Model id: e03ee7b7-7773-4435-b744-5ea8beb225cf (commit ce10c65de6bc5d93cf8327721429aa53f7ee9cb5)  
+Loss fn: softmax_cross_entropy  
+> Performance vs prev model:  
+> softmax_cross_entropy -    
+> accuracy - 
+> recall - 
+> precision -   
+> specificity -     
