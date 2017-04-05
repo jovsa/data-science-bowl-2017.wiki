@@ -51,8 +51,18 @@ W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] 
 #### Model id: e03ee7b7-7773-4435-b744-5ea8beb225cf (commit ce10c65de6bc5d93cf8327721429aa53f7ee9cb5)  
 Loss fn: softmax_cross_entropy  
 > Performance vs prev model:  
-> softmax_cross_entropy -    
-> accuracy - 
-> recall - 
+> softmax_cross_entropy - flattened out at 0.93
+> accuracy - max'd out at 0.6  
+> recall - low for classes 1-3  
+> precision - low for all classes  
+> specificity - low for class 0  
+
+
+#### Model id: e03ee7b7-7773-4435-b744-5ea8beb225cf (commit b0c32fc06eccd57fa4d47688fa441754c62228ed)  
+Loss fn: softmax_cross_entropy  
+> Performance vs prev model:  
+> softmax_cross_entropy - 
+> accuracy -   
+> recall -   
 > precision -   
-> specificity -     
+> specificity -   
