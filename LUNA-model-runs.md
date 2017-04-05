@@ -57,8 +57,7 @@ Loss fn: softmax_cross_entropy
 > precision - low for all classes  
 > specificity - low for class 0  
 
-
-#### Model id: e03ee7b7-7773-4435-b744-5ea8beb225cf (commit b0c32fc06eccd57fa4d47688fa441754c62228ed)  
+#### Model id:  (commit b0c32fc06eccd57fa4d47688fa441754c62228ed)  
 Loss fn: softmax_cross_entropy  
 > Performance vs prev model:  
 > softmax_cross_entropy - 
