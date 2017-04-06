@@ -227,8 +227,8 @@ TRESHOLD_3 = 0.00
 TRESHOLD_2 = 0.00  
 TRESHOLD_1 = 0.00  
 TRESHOLD_0 = 0.00
-validation_0-logloss: 
-Post-trian validation log loss:                          
+validation_0-logloss:0.573951  
+Post-trian validation log loss: 0.5739569109997579                         
 commit: 8306a78    
 Generated submission file:  
 Note: Changed source to un segmented data.
@@ -243,9 +243,56 @@ TRESHOLD_3 = 0.00
 TRESHOLD_2 = 0.00  
 TRESHOLD_1 = 0.00  
 TRESHOLD_0 = 0.00
-validation_0-logloss: 
-Post-trian validation log loss:                          
+validation_0-logloss:0.573951  
+Post-trian validation log loss: 0.5739569109997579                            
 commit: 8ccf3b2    
+Generated submission file:  
+Note: Changed source to un segmented data.
+
+
+### Run 18:
+NUM_BINS_3 = 100   
+NUM_BINS_2 = 100  
+NUM_BINS_1 = 100     
+NUM_BINS_0 = 100 
+TRESHOLD_3 = 0.28  
+TRESHOLD_2 = 0.34  
+TRESHOLD_1 = 0.33  
+TRESHOLD_0 = 0.08  
+validation_0-logloss:0.573725        
+Post-trian validation log loss: 0.5737636757748468                       
+commit: f2b7192    
+Generated submission file: /kaggle/dev/data-science-bowl-2017-data/submissions/submission-1491518684.csv      
+Note: Changed source to un segmented data.
+
+
+### Run 19:
+NUM_BINS_3 = 100   
+NUM_BINS_2 = 100  
+NUM_BINS_1 = 100     
+NUM_BINS_0 = 100 
+TRESHOLD_3 = 0.73  
+TRESHOLD_2 = 0.66  
+TRESHOLD_1 = 0.67  
+TRESHOLD_0 = 0.92  
+validation_0-logloss:0.575597 
+Post-trian validation log loss: 0.5756124058472258             
+commit: 1134311    
+Generated submission file: /kaggle/dev/data-science-bowl-2017-data/submissions/submission-1491519665.csv
+Note: Changed source to un segmented data.
+
+### Run 20:
+NUM_BINS_3 = 100   
+NUM_BINS_2 = 100  
+NUM_BINS_1 = 100     
+NUM_BINS_0 = 100 
+TRESHOLD_3 = 0.04  
+TRESHOLD_2 = 0.11  
+TRESHOLD_1 = 0.16  
+TRESHOLD_0 = 0.12  
+validation_0-logloss: 
+Post-trian validation log loss:              
+commit: c1e4fda      
 Generated submission file:  
 Note: Changed source to un segmented data.
 
