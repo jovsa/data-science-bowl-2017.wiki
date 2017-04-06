@@ -85,6 +85,7 @@ W is one of [69920.0/40591.0, 1.5 * 69920.0/14624.0, 1.5 * 69920.0/10490.0, 6992
 > recall - higher for class 1, 2, 3. much worse for class 0
 > precision - same as 09dc3a07-fbeb-4c86-8f79-39cddccdd84c  
 > specificity - slightly better for class 0. worse for class 1. same for class 2, 3  
+Analysis: Extra weight penalty for class 1 and 2 improved recall for those classes but made it much worse for class 0. Accuracy worse overall.
 
 #### Model id: (commit 080065f8395718a2be42582b45283b4ad1641660)  
 Loss fn: softamx_cross_entropy
