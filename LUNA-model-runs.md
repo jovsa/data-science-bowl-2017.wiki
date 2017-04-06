@@ -66,12 +66,21 @@ Loss fn: softmax_cross_entropy
 > precision -  same as 09dc3a07-fbeb-4c86-8f79-39cddccdd84c  
 > specificity - same as 09dc3a07-fbeb-4c86-8f79-39cddccdd84c  
 
-
 #### Model id: 16e4ebd9-ec7c-4fd3-bb79-86c3323fb993 (commit 68c02647b2aea160d986d847c3a406adf39d94d8)  
 Loss fn: weighted_softmax_cross_entropy  
+W is one of [69920.0/40591.0, 69920.0/14624.0, 69920.0/10490.0, 69920.0/4215.0] based on y_label for that example  
 > Performance vs prev model:  
-> softmax_cross_entropy - 
-> accuracy - 
-> recall -   
+> softmax_cross_entropy - worse than 09dc3a07-fbeb-4c86-8f79-39cddccdd84c  
+> accuracy - worse than 09dc3a07-fbeb-4c86-8f79-39cddccdd84c  
+> recall -  worse for class 0, 1, 2. better for class 3
+> precision - worse than 09dc3a07-fbeb-4c86-8f79-39cddccdd84c  
+> specificity - worse than 09dc3a07-fbeb-4c86-8f79-39cddccdd84c  
+
+#### Model id: a69cc80e-4c2c-4200-aac4-4649b1cbab06 (commit 28e3a48a70cdaa0ebc303328dcbe541eb1480673)  
+W is one of [69920.0/40591.0, 1.5 * 69920.0/14624.0, 1.5 * 69920.0/10490.0, 69920.0/4215.0] based on y_label for that example  
+> Performance vs prev model:  
+> softmax_cross_entropy -   
+> accuracy -   
+> recall - 
 > precision -   
-> specificity -  
+> specificity -   
