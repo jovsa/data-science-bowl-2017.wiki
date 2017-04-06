@@ -57,11 +57,21 @@ Loss fn: softmax_cross_entropy
 > precision - low for all classes  
 > specificity - low for class 0  
 
-#### Model id:  (commit b0c32fc06eccd57fa4d47688fa441754c62228ed)  
+#### Model id: 6bb8bb05-20f1-456c-937b-41c2b7b8d449 (commit b0c32fc06eccd57fa4d47688fa441754c62228ed)  
 Loss fn: softmax_cross_entropy  
 > Performance vs prev model:  
+> softmax_cross_entropy - same as 09dc3a07-fbeb-4c86-8f79-39cddccdd84c
+> accuracy - same as 09dc3a07-fbeb-4c86-8f79-39cddccdd84c  
+> recall - slightly better for class 2,3 compared to 09dc3a07-fbeb-4c86-8f79-39cddccdd84c  
+> precision -  same as 09dc3a07-fbeb-4c86-8f79-39cddccdd84c  
+> specificity - same as 09dc3a07-fbeb-4c86-8f79-39cddccdd84c  
+
+
+#### Model id: 16e4ebd9-ec7c-4fd3-bb79-86c3323fb993 (commit 68c02647b2aea160d986d847c3a406adf39d94d8)  
+Loss fn: weighted_softmax_cross_entropy  
+> Performance vs prev model:  
 > softmax_cross_entropy - 
-> accuracy -   
+> accuracy - 
 > recall -   
 > precision -   
-> specificity -   
+> specificity -  
