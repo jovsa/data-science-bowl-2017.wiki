@@ -290,8 +290,8 @@ TRESHOLD_3 = 0.04
 TRESHOLD_2 = 0.11  
 TRESHOLD_1 = 0.16  
 TRESHOLD_0 = 0.12  
-validation_0-logloss: 
-Post-trian validation log loss:              
+validation_0-logloss: 0.573 
+Post-trian validation log loss: 0.573             
 commit: c1e4fda      
 Generated submission file:  
 Note: Changed source to un segmented data.
