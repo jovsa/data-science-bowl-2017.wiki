@@ -297,6 +297,21 @@ Generated submission file:
 Note: Changed source to un segmented data.
 
 
+### Run 21:
+NUM_BINS_3 = 100   
+NUM_BINS_2 = 100  
+NUM_BINS_1 = 100     
+NUM_BINS_0 = 100 
+TRESHOLD_3 = 0.00
+TRESHOLD_2 = 0.00 
+TRESHOLD_1 = 0.00  
+TRESHOLD_0 = 0.00  
+validation_0-logloss:0.577679   
+Post-trian validation log loss: 0.5776843854891403                   
+commit: 512e617      
+Generated submission file:   -  
+Note: Changed source to un segmented data and used max instead of average. 
+
 
 
 
