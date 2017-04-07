@@ -93,7 +93,7 @@ Batch size: 128
 > Performance vs prev model:  
 > softmax_cross_entropy - same as 09dc3a07-fbeb-4c86-8f79-39cddccdd84c  
 > accuracy - slightly better than 09dc3a07-fbeb-4c86-8f79-39cddccdd84c    
-> recall - same or better than 09dc3a07-fbeb-4c86-8f79-39cddccdd84c for all classes
+> recall - same or better than 09dc3a07-fbeb-4c86-8f79-39cddccdd84c for all classes  
 > precision - same for class 0, better for class 1-3  
-> specificity - same for class 1-3, better for class 0
-Analysis: Increasing batch size seems to have improved all metrics, looks like this is the new best model.
+> specificity - same for class 1-3, better for class 0  
+Analysis: Increasing batch size seems to have improved all metrics, looks like this is the new best model.  
