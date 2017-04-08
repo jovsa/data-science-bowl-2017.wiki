@@ -328,6 +328,28 @@ Generated submission file: /kaggle/dev/data-science-bowl-2017-data/submissions/s
 Note: Changed source to un segmented data and used average and removed sorting. 
 
 
+### Run 23:
+NUM_BINS_3 = 100   
+NUM_BINS_2 = 100  
+NUM_BINS_1 = 100     
+NUM_BINS_0 = 100 
+TRESHOLD_3 = 0.00
+TRESHOLD_2 = 0.00 
+TRESHOLD_1 = 0.00  
+TRESHOLD_0 = 0.00  
+ validation_0-logloss:0.579892 
+Post-trian validation log loss:    
+commit: 6b36c63        
+Generated submission file:  
+Note: Sending random normal values
+
+
+### Run 23:
+validation_0-logloss:0.579892 
+Post-trian validation log loss:    
+commit: 4fb3ead        
+Generated submission file:  
+Note: Sending random normal values
 
 
 
