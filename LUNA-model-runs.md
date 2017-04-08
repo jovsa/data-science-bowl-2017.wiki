@@ -97,3 +97,14 @@ Batch size: 128
 > precision - same for class 0, better for class 1-3  
 > specificity - same for class 1-3, better for class 0  
 Analysis: Increasing batch size seems to have improved all metrics, looks like this is the new best model.  
+
+#### Model id: 4ba9ca74-7994-42bf-9d9f-3a8dd682e623 (commit b34d4a6e6181ec4f3c100e30814cf41b80999e84)  
+Loss fn: softamx_cross_entropy  
+Batch size: 128  
+Num classes: 2
+> Performance vs prev model:  
+> softmax_cross_entropy -   
+> accuracy - 
+> recall - 
+> precision - 
+> specificity - 
