@@ -104,7 +104,8 @@ Batch size: 128
 Num classes: 2
 > Performance vs prev model:  
 > softmax_cross_entropy -   
-> accuracy - 90%
-> recall - 90+% for both classes
-> precision - 90+% for both classes
-> specificity - 90+% for both classes
+> accuracy - 90%  
+> recall - 90+% for both classes  
+> precision - 90+% for both classes  
+> specificity - 90+% for both classes  
+Analysis: Best model yet
