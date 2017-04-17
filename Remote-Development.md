@@ -44,9 +44,9 @@ https://convective.wordpress.com/2014/05/27/disk-storage-on-linux-vms-in-azure/
 
 `sudo mount -t ext4 /dev/sdb1 /kaggle_3`   
 
-`lsblk ‒‒fs`
+`lsblk ‒‒fs`  
 
-### Tensorboard
+## Tensorboard
 Start tensorboard (on defualt port 6006):
 `tensorboard --logdir=data-science-bowl-2017-data/tensorboard_summaries`   
 > Note: this will start tensorboard on the default port:6006. However, only 1 user can listen to this port.   
@@ -54,7 +54,7 @@ Start tensorboard (on defualt port 6006):
 Start tensorboard on any port (port 8008 for example):    
 `tensorboard --logdir=data-science-bowl-2017-data/tensorboard_summaries ---port=8008`  
   
-### GPU 
+## GPU 
 To get tensorflow to use NO GPU:  
 `CUDA_VISIBLE_DEVICES="" python model.py`  
 
