@@ -11,10 +11,9 @@ _alternatively, to connect to a port_
 
 ## SSH File Sync   
 * Ashish computer:   
- * Mounting:  
+  * Mounting:  
 `sudo sshfs -o allow_other,default_permissions plexadmin@ml-box.canadaeast.cloudapp.azure.com:/kaggle/dev/ashish /mnt/kaggle/dev/ashish`  
- 
- * Unmounting:  
+  * Unmounting:  
 `sudo umount -f /mnt/kaggle/dev/ashish`
 
 * Jovan computer: 
