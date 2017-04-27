@@ -1,0 +1,16 @@
+c54b3278-d980-449b-af50-cd4634b6f6b5
+Loss fn: Weighted softmax cross entropy
+Input: Nodules NZ
+Batch size: 32
+Result: Val accuracy maxd out at 40% (loss increasing)
+
+4a1eb5ad-57b3-4362-b6f5-1a2c3a6220b4
+Loss fn: Log loss
+Input: Nodules NZ
+Batch size: 32
+Result: Val accuracy maxd out at 40% (loss increasing)
+
+66c76b4a-f718-4b57-bd76-fb6da68da2fd
+Loss fn: Log loss
+Input: Nodules NZ
+Batch size: 64
