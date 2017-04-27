@@ -34,4 +34,11 @@ Loss fn: Log loss
 Input: Nodules NZ augmented  
 Batch size: 64  
 Dropout: 0.25  
-Result: 
+Result: Same perf as previous model since dropout 0.25 implies keep only 25% of previous layers  
+
+**5ec02db1-a571-4153-9094-4ff6d9dfdc5c**  
+Loss fn: Log loss  
+Input: Nodules NZ augmented  
+Batch size: 64  
+Dropout: 0.75  
+Result:   
