@@ -14,3 +14,10 @@ Result: Val accuracy maxd out at 40% (loss increasing)
 Loss fn: Log loss
 Input: Nodules NZ
 Batch size: 64
+Result: Val log loss increasing very quickly
+
+8079c9aa-d8ea-42eb-a227-c243617630fe
+Loss fn: Log loss
+Input: Nodules NZ augmented
+Batch size: 64
+Result: 
