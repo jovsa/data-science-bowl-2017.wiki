@@ -1,4 +1,4 @@
-**c54b3278-d980-449b-af50-cd4634b6f6b5  **
+**c54b3278-d980-449b-af50-cd4634b6f6b5**  
 Loss fn: Weighted softmax cross entropy  
 Input: Nodules NZ  
 Batch size: 32  
