@@ -20,4 +20,4 @@ Result: Val log loss increasing very quickly
 Loss fn: Log loss
 Input: Nodules NZ augmented
 Batch size: 64
-Result: 
+Result: Both validation and training log loss stuck at 0.34-0.36. May need to increase layers to improve training
