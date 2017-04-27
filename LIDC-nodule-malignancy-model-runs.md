@@ -27,4 +27,11 @@ Loss fn: Log loss
 Input: Nodules NZ augmented  
 Batch size: 64  
 Dropout: 0.5  
-Result: Both val and train log loss flat. Model not learning anything
+Result: Both val and train log loss flat. Model not learning anything  
+
+**45041970-042c-49f5-8a9c-17bf970940fd**  
+Loss fn: Log loss  
+Input: Nodules NZ augmented  
+Batch size: 64  
+Dropout: 0.25  
+Result: 
