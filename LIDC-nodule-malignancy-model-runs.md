@@ -42,3 +42,10 @@ Input: Nodules NZ augmented
 Batch size: 64  
 Dropout: 0.75  
 Result: Perf same as 8079c9aa-d8ea-42eb-a227-c243617630fe. Dropout didnt make any difference  
+
+**c19745ba-230d-4b19-b7f0-ad4ffc7cda22**  
+Loss fn: Log loss  
+Input: Nodules NZ augmented  
+Batch size: 64    
+Layers: Double number of filters in all convolution layers except first
+Result:   
