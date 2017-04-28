@@ -48,4 +48,4 @@ Loss fn: Log loss
 Input: Nodules NZ augmented  
 Batch size: 64    
 Layers: Double number of filters in all convolution layers except first
-Result:   
+Result: Val loss start increasing as train loss decreasing (overfitting)  
