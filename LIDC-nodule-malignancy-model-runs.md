@@ -41,4 +41,4 @@ Loss fn: Log loss
 Input: Nodules NZ augmented  
 Batch size: 64  
 Dropout: 0.75  
-Result:   
+Result: Perf same as 8079c9aa-d8ea-42eb-a227-c243617630fe. Dropout didnt make any difference  
