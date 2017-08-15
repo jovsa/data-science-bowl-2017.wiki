@@ -31,6 +31,11 @@ _alternatively, to connect to a port_
 * Resources to set up SSH file sync:  
  * [For Mac-OS](https://amaral.northwestern.edu/resources/guides/mounting-remote-folder-os-x-over-ssh)   
 
+## RSync
+`rsync -P -e scp ~/GitHub/evolution-strategies-exploration/run_summaries/runtime_analysis.zip plexadmin@ml-box-gpu.eastus.cloudapp.azure.com:/kaggle/dev/jovan/evolution-strategies-exploration/run_summaries/`
+
+
+
 ## Mount VHD to VM    
 https://convective.wordpress.com/2014/05/27/disk-storage-on-linux-vms-in-azure/    
 `fdisk -l`   
